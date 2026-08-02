@@ -1,0 +1,301 @@
+00:19:36.379 POST https://restful-booker.herokuapp.com/booking: {
+  "Network": {
+    "addresses": {
+      "local": {
+        "address": "172.17.0.2",
+        "family": "IPv4",
+        "port": 59112
+      },
+      "remote": {
+        "address": "23.22.130.173",
+        "family": "IPv4",
+        "port": 443
+      }
+    },
+    "tls": {
+      "reused": true,
+      "authorized": true,
+      "authorizationError": null,
+      "cipher": {
+        "name": "ECDHE-RSA-AES128-GCM-SHA256",
+        "standardName": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+        "version": "TLSv1.2"
+      },
+      "protocol": "TLSv1.2",
+      "ephemeralKeyInfo": {},
+      "peerCertificate": {}
+    }
+  },
+  "Request Headers": {
+    "content-type": "application/json",
+    "user-agent": "PostmanRuntime/7.54.0",
+    "accept": "*/*",
+    "cache-control": "no-cache",
+    "postman-token": "35b9fd06-4f12-4c83-8d9d-c98fbb60d179",
+    "host": "restful-booker.herokuapp.com",
+    "accept-encoding": "gzip, deflate, br",
+    "connection": "keep-alive"
+  },
+  "Request Body": "{\r\n    \"firstname\": \"Tester\",\r\n    \"lastname\": \"QA\",\r\n    \"totalprice\": 111,\r\n    \"depositpaid\": true,\r\n    \"bookingdates\": {\r\n        \"checkin\": \"2018-01-01\",\r\n        \"checkout\": \"2019-01-01\"\r\n    },\r\n    \"additionalneeds\": \"Breakfast\"\r\n}",
+  "Response Headers": {
+    "content-length": "197",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Fri, 05 Jun 2026 18:49:36 GMT",
+    "etag": "W/\"c5-jjUkeM4HSftLL4x4dFVBpCrMntQ\"",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=aPuofVWSqcBSSGhWZsC0jVryqRBJuDHcjblJZtyFDIA%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1780685376\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=aPuofVWSqcBSSGhWZsC0jVryqRBJuDHcjblJZtyFDIA%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1780685376\"",
+    "server": "Heroku",
+    "via": "1.1 heroku-router",
+    "x-powered-by": "Express"
+  },
+  "Response Body": "{\"bookingid\":4751,\"booking\":{\"firstname\":\"Tester\",\"lastname\":\"QA\",\"totalprice\":111,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2018-01-01\",\"checkout\":\"2019-01-01\"},\"additionalneeds\":\"Breakfast\"}}"
+}
+00:19:43.644 GET https://restful-booker.herokuapp.com/booking/4751: {
+  "Network": {
+    "addresses": {
+      "local": {
+        "address": "172.17.0.2",
+        "family": "IPv4",
+        "port": 33626
+      },
+      "remote": {
+        "address": "23.22.130.173",
+        "family": "IPv4",
+        "port": 443
+      }
+    },
+    "tls": {
+      "reused": false,
+      "authorized": true,
+      "authorizationError": null,
+      "cipher": {
+        "name": "ECDHE-RSA-AES128-GCM-SHA256",
+        "standardName": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+        "version": "TLSv1.2"
+      },
+      "protocol": "TLSv1.2",
+      "ephemeralKeyInfo": {
+        "type": "ECDH",
+        "name": "prime256v1",
+        "size": 256
+      },
+      "peerCertificate": {
+        "subject": {
+          "commonName": "*.herokuapp.com",
+          "alternativeNames": "DNS:*.herokuapp.com"
+        },
+        "issuer": {
+          "country": "US",
+          "organization": "Amazon",
+          "commonName": "Amazon RSA 2048 M01"
+        },
+        "validFrom": "Jan  1 00:00:00 2026 GMT",
+        "validTo": "Jan 29 23:59:59 2027 GMT",
+        "fingerprint": "D4:E8:72:3F:84:4C:25:02:A6:D0:20:70:A3:C9:AB:0A:74:8D:40:E5",
+        "serialNumber": "0566F1B7851091638DFEBBE158CFC9FB"
+      }
+    }
+  },
+  "Request Headers": {
+    "user-agent": "PostmanRuntime/7.54.0",
+    "accept": "*/*",
+    "cache-control": "no-cache",
+    "postman-token": "9871f0b5-4554-4964-8b59-1104a47fbe43",
+    "host": "restful-booker.herokuapp.com",
+    "accept-encoding": "gzip, deflate, br",
+    "connection": "keep-alive"
+  },
+  "Response Headers": {
+    "content-length": "168",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Fri, 05 Jun 2026 18:49:43 GMT",
+    "etag": "W/\"a8-ABAukidr4X16+BZquzff+vwtvlQ\"",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=YhmKvaoA5f1dOJ9tJRFF8iKllIRzJUI8xZqrfGo8Z%2Bc%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1780685383\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=YhmKvaoA5f1dOJ9tJRFF8iKllIRzJUI8xZqrfGo8Z%2Bc%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1780685383\"",
+    "server": "Heroku",
+    "via": "1.1 heroku-router",
+    "x-powered-by": "Express"
+  },
+  "Response Body": "{\"firstname\":\"Tester\",\"lastname\":\"QA\",\"totalprice\":111,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2018-01-01\",\"checkout\":\"2019-01-01\"},\"additionalneeds\":\"Breakfast\"}"
+}
+00:19:50.125 POST https://restful-booker.herokuapp.com/auth: {
+  "Network": {
+    "addresses": {
+      "local": {
+        "address": "172.17.0.2",
+        "family": "IPv4",
+        "port": 59112
+      },
+      "remote": {
+        "address": "23.22.130.173",
+        "family": "IPv4",
+        "port": 443
+      }
+    },
+    "tls": {
+      "reused": true,
+      "authorized": true,
+      "authorizationError": null,
+      "cipher": {
+        "name": "ECDHE-RSA-AES128-GCM-SHA256",
+        "standardName": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+        "version": "TLSv1.2"
+      },
+      "protocol": "TLSv1.2",
+      "ephemeralKeyInfo": {},
+      "peerCertificate": {}
+    }
+  },
+  "Request Headers": {
+    "content-type": "application/json",
+    "user-agent": "PostmanRuntime/7.54.0",
+    "accept": "*/*",
+    "cache-control": "no-cache",
+    "postman-token": "fe8578c6-9f4e-41ee-ab00-4dbe2cfdf644",
+    "host": "restful-booker.herokuapp.com",
+    "accept-encoding": "gzip, deflate, br",
+    "connection": "keep-alive"
+  },
+  "Request Body": "{\r\n    \"username\": \"admin\",\r\n    \"password\": \"password123\"\r\n    \r\n}",
+  "Response Headers": {
+    "content-length": "27",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Fri, 05 Jun 2026 18:49:50 GMT",
+    "etag": "W/\"1b-iQ9lW1m/mCdZH3HU3flL9QXEqKc\"",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=Vjahs1FgtA2egoEYbbAlQi0Y%2FLH6l5lpjdKUVdecZ7w%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1780685390\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=Vjahs1FgtA2egoEYbbAlQi0Y%2FLH6l5lpjdKUVdecZ7w%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1780685390\"",
+    "server": "Heroku",
+    "via": "1.1 heroku-router",
+    "x-powered-by": "Express"
+  },
+  "Response Body": "{\"token\":\"c06e1b4dbef575a\"}"
+}
+00:19:55.419 PUT https://restful-booker.herokuapp.com/booking/4751: {
+  "Network": {
+    "addresses": {
+      "local": {
+        "address": "172.17.0.2",
+        "family": "IPv4",
+        "port": 59112
+      },
+      "remote": {
+        "address": "23.22.130.173",
+        "family": "IPv4",
+        "port": 443
+      }
+    },
+    "tls": {
+      "reused": true,
+      "authorized": true,
+      "authorizationError": null,
+      "cipher": {
+        "name": "ECDHE-RSA-AES128-GCM-SHA256",
+        "standardName": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+        "version": "TLSv1.2"
+      },
+      "protocol": "TLSv1.2",
+      "ephemeralKeyInfo": {},
+      "peerCertificate": {}
+    }
+  },
+  "Request Headers": {
+    "content-type": "application/json",
+    "user-agent": "PostmanRuntime/7.54.0",
+    "accept": "*/*",
+    "cache-control": "no-cache",
+    "postman-token": "57eb9f4a-bed3-4bba-b517-004f18aabe0c",
+    "host": "restful-booker.herokuapp.com",
+    "accept-encoding": "gzip, deflate, br",
+    "connection": "keep-alive",
+    "cookie": "token=c06e1b4dbef575a"
+  },
+  "Request Body": "{\r\n    \"firstname\": \"update2\",\r\n    \"lastname\": \"booking\",\r\n    \"totalprice\": 111,\r\n    \"depositpaid\": true,\r\n    \"bookingdates\": {\r\n        \"checkin\": \"2018-01-01\",\r\n        \"checkout\": \"2019-01-01\"\r\n    },\r\n    \"additionalneeds\": \"superb owls\"\r\n}",
+  "Response Headers": {
+    "content-length": "176",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Fri, 05 Jun 2026 18:49:55 GMT",
+    "etag": "W/\"b0-LVG+6EwSjW3Qy5ToGXA+l7mPk7g\"",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=A0ULz6HK8VzmqtWhMT3nyvIQ8DTIu%2BgmBq3W2ERuTII%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1780685395\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=A0ULz6HK8VzmqtWhMT3nyvIQ8DTIu%2BgmBq3W2ERuTII%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1780685395\"",
+    "server": "Heroku",
+    "via": "1.1 heroku-router",
+    "x-powered-by": "Express"
+  },
+  "Response Body": "{\"firstname\":\"update2\",\"lastname\":\"booking\",\"totalprice\":111,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2018-01-01\",\"checkout\":\"2019-01-01\"},\"additionalneeds\":\"superb owls\"}"
+}
+00:20:02.201 DELETE https://restful-booker.herokuapp.com/booking/4751: {
+  "Network": {
+    "addresses": {
+      "local": {
+        "address": "172.17.0.2",
+        "family": "IPv4",
+        "port": 57592
+      },
+      "remote": {
+        "address": "3.209.172.72",
+        "family": "IPv4",
+        "port": 443
+      }
+    },
+    "tls": {
+      "reused": false,
+      "authorized": true,
+      "authorizationError": null,
+      "cipher": {
+        "name": "ECDHE-RSA-AES128-GCM-SHA256",
+        "standardName": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+        "version": "TLSv1.2"
+      },
+      "protocol": "TLSv1.2",
+      "ephemeralKeyInfo": {
+        "type": "ECDH",
+        "name": "prime256v1",
+        "size": 256
+      },
+      "peerCertificate": {
+        "subject": {
+          "commonName": "*.herokuapp.com",
+          "alternativeNames": "DNS:*.herokuapp.com"
+        },
+        "issuer": {
+          "country": "US",
+          "organization": "Amazon",
+          "commonName": "Amazon RSA 2048 M01"
+        },
+        "validFrom": "Jan  1 00:00:00 2026 GMT",
+        "validTo": "Jan 29 23:59:59 2027 GMT",
+        "fingerprint": "D4:E8:72:3F:84:4C:25:02:A6:D0:20:70:A3:C9:AB:0A:74:8D:40:E5",
+        "serialNumber": "0566F1B7851091638DFEBBE158CFC9FB"
+      }
+    }
+  },
+  "Request Headers": {
+    "content-type": "application/json",
+    "user-agent": "PostmanRuntime/7.54.0",
+    "accept": "*/*",
+    "cache-control": "no-cache",
+    "postman-token": "cb3571de-2daa-4090-accc-883a3e859c86",
+    "host": "restful-booker.herokuapp.com",
+    "accept-encoding": "gzip, deflate, br",
+    "connection": "keep-alive",
+    "cookie": "token=c06e1b4dbef575a"
+  },
+  "Request Body": "{\r\n    \"username\": \"admin\",\r\n    \"password\": \"password123\"\r\n    \r\n}",
+  "Response Headers": {
+    "content-length": "7",
+    "content-type": "text/plain; charset=utf-8",
+    "date": "Fri, 05 Jun 2026 18:50:02 GMT",
+    "etag": "W/\"7-rM9AyJuqT6iOan/xHh+AW+7K/T8\"",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=GfIoZsB5cpTnUQ2%2BC0JPNGkVTVzXrarv9z3UVKZn6OA%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1780685402\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=GfIoZsB5cpTnUQ2%2BC0JPNGkVTVzXrarv9z3UVKZn6OA%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1780685402\"",
+    "server": "Heroku",
+    "via": "1.1 heroku-router",
+    "x-powered-by": "Express"
+  },
+  "Response Body": "Created"
+}

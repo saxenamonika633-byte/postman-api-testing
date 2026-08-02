@@ -1,0 +1,97 @@
+Postman API test scripts 
+
+set API response as a veritable environment 
+var jsonData = pm.response.json();
+pm.environment.set("b_id", jsonData.bookingid);
+
+var jsonData = pm.response.json();                  
+pm.environment.set("b_token ", jsonData.token );
+
+var jsonData = pm.response.json();       
+pm.environment.set("b_id", jsonData.bookingid);
+
+    ``
+var jsonData = pm.response.json();
+pm.environment.set("b_id", jsonData.bookingid);
+
+
+//ststus code validation 
+pm.test("Status code is 200", function () {
+    pm.response.to.have.status(200);
+});
+
+pm.test("Response time is less than 1000ms", function () {
+    pm.expect(pm.response.responseTime).to.be.below(1000);
+});
+
+
+const schema = {
+    "firstname": "Tester",
+    "lastname": "QA",
+    "totalprice": 111,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2018-01-01",
+        "checkout": "2019-01-01"
+    },
+    "additionalneeds": "Breakfast"
+}
+pm.test("Schema is valid", function () {
+    pm.response.to.have.jsonSchema(schema);
+});
+
+//postman console 
+const response = pm.response.json();
+console.log("Booking ID:", response.bookingid);
+
+
+//RESPONSE BODY  string validation
+pm.test("vrify the response Body matches string", function () {
+    pm.expect(pm.response.text()).to.include("Tester");
+});
+
+//response header validation > contan=t type header check 
+//ample:  response content type validation 
+pm.test("Content-Type is present", function () {
+        pm.response.to.have.header("Content-Type","application/json; charset=utf-8");
+    });
+
+
+//response header validation > Content-Length header check 
+//Example:  response content Length validation 
+pm.test("Content-Length is present", function () {
+        pm.response.to.have.header("Content-Length","197");
+    });
+
+
+//Response body Jason value check   
+pm.test("verify first name", function () {
+    var jsonData = pm.response.json();
+    pm.expect(jsonData.booking.firstname).to.eql("Tester");
+});
+
+//Response body Jason value check   
+pm.test("verify Additional Needs", function () {
+    var jsonData = pm.response.json();
+    pm.expect(jsonData.booking.additionalneeds).to.eql("Breakfast");
+});
+
+//Response body Jason value check   
+pm.test("verify booking id", function () {
+    var jsonData = pm.response.json();
+    var bookingId = pm.environment.get("b_id");
+
+    pm.expect(jsonData.bookingid).to.eql(Number(bookingId));
+});
+
+
+//Response body Jason value check   
+pm.test("verify booking id", function () {
+    var jsonData = pm.response.json();
+pm.expect(jsonData.bookingid).to.eql(pm.environment.get("b_id"));
+});
+
+pm.test("Body matches string", function () {
+    pm.expect(pm.response.text()).to.include("Breakfast");
+});
+  

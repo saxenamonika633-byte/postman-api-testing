@@ -1,0 +1,16 @@
+page object model 
+
+----------
+Test case 
+---------
+locators 
+test method ----code ---- validations +Actions
+
+
+2. Approaches to create page object classes 
+
+----------------------
+1) without using page factory 
+2) using factory
+---------------
+webElement usertxt= driver.findElement(By.xpath("//input[@placeholder ='username']");

@@ -1,0 +1,32 @@
+As a highly skilled QA Engineer with over 4 years of experience in software quality assurance, I specialize in ensuring the highest quality standards for both web and mobile applications. My expertise spans across manual testing, test planning, and comprehensive bug reporting. I am dedicated to delivering meticulous and thorough testing processes that guarantee robust and reliable software solutions.
+
+
+**Key Skills and Expertise**
+**Manual Testing** Extensive experience in functional, regression, integration, system, and usability testing.
+
+**Test Planning and Strategy** Crafting detailed test plans, test cases, and test scripts to cover all aspects of the application.
+
+**Bug Tracking and Reporting** : Skilled in using bug tracking tools like JIRA, Trello,Bugzilla, and Asana to document and manage defects.
+
+**Performance Testing**: Conducting performance and load testing using JMeter and other relevant tools.
+
+**Collaboration and Communication**: Strong communication skills for effective collaboration with development teams and stakeholders.
+
+**Experience Highlights:**
+- Successfully led the QA efforts for major projects.
+- Conducted comprehensive testing for applications and ensuring high performance and reliability.
+
+**Tools and Technologies**
+**Bug Tracking** : JIRA, Bugzilla, Asana
+**Performance Testing**: JMeter
+
+
+**Why Choose Me:**
+**Detail-Oriented** : I have a keen eye for detail, ensuring that no bug goes unnoticed.
+
+**Problem Solver**: I enjoy solving complex problems and ensuring that the software functions flawlessly.
+**Dependable**: Clients can rely on me to meet deadlines and maintain high-quality standards.
+**Continuous Learner**: I stay updated with the latest QA trends and technologies to provide the best solutions.
+
+**Contact:**
+Ready to ensure your software is flawless and reliable? Let's connect and discuss how I can contribute to your project's success. Feel free to reach out to me here on Upwork.
